@@ -1,0 +1,7 @@
+F_us=10.0040 B_us=5.7910 L_us=0.1403 cutoff=1
+initial keys=1000 direct=1 us_per_key=25.5075 bytes_per_gate=8120
+initial keys=1000 direct=0 us_per_key=25.4256 bytes_per_gate=8120
+initial keys=10000 direct=1 us_per_key=28.0427 bytes_per_gate=8120
+initial keys=10000 direct=0 us_per_key=29.1896 bytes_per_gate=8120
+initial keys=100000 direct=1 us_per_key=24.0720 bytes_per_gate=8120
+initial keys=100000 direct=0 us_per_key=47.4794 bytes_per_gate=8120

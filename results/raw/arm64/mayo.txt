@@ -1,0 +1,36 @@
+matrix layout: 383680 individual writes checked
+MAYO_1 R3  pk=1456 sig=464 epk_alloc=156704 filter_bytes=395120
+KAT 100 valid, 100 message changes, 400 projected output comparisons passed
+expand_us 13.8125
+det_setup_us 95.6875
+random_setup_us 501.3750
+invalid_compact_us 50.2852  full_calls 1024/1024
+invalid_expanded_us 36.1855  full_calls 1024/1024
+invalid_deterministic_us 26.8389  full_calls 62/1024
+invalid_random_us 26.6416  full_calls 57/1024
+valid_compact_us 48.8418  full_calls 1024/1024
+valid_expanded_us 34.8525  full_calls 1024/1024
+valid_deterministic_us 58.6309  full_calls 1024/1024
+valid_random_us 58.4609  full_calls 1024/1024
+changed_compact_us 49.8691  full_calls 1024/1024
+changed_expanded_us 35.3145  full_calls 1024/1024
+changed_deterministic_us 26.3789  full_calls 64/1024
+changed_random_us 26.1914  full_calls 56/1024
+matrix layout: 91805 individual writes checked
+MAYO_2 R3  pk=2928 sig=239 epk_alloc=119776 filter_bytes=96288
+KAT 100 valid, 100 message changes, 400 projected output comparisons passed
+expand_us 12.8125
+det_setup_us 23.5625
+random_setup_us 115.1875
+invalid_compact_us 29.1387  full_calls 1024/1024
+invalid_expanded_us 18.6172  full_calls 1024/1024
+invalid_deterministic_us 15.2422  full_calls 69/1024
+invalid_random_us 14.9189  full_calls 56/1024
+valid_compact_us 28.9424  full_calls 1024/1024
+valid_expanded_us 18.4131  full_calls 1024/1024
+valid_deterministic_us 32.5039  full_calls 1024/1024
+valid_random_us 32.2139  full_calls 1024/1024
+changed_compact_us 28.7803  full_calls 1024/1024
+changed_expanded_us 18.3496  full_calls 1024/1024
+changed_deterministic_us 14.1055  full_calls 24/1024
+changed_random_us 14.1523  full_calls 24/1024

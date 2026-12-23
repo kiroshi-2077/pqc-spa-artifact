@@ -1,0 +1,18 @@
+SNOVA_I_K pk=376 signature=528 expanded_pk=163904 first_block_GF16=32 total_GF16=96
+KAT: official 100 valid and 200 changed inputs matched all three paths
+expand_us=43.6533 frames=128 rounds=9 message=96
+random_invalid api_us=150.4615 expanded_us=103.4069 screened_then_full_us=94.2174 original_calls_after_screen=0/1152
+valid api_us=150.5854 expanded_us=103.3177 screened_then_full_us=197.7020 original_calls_after_screen=1152/1152
+changed api_us=150.2426 expanded_us=103.3699 screened_then_full_us=94.2683 original_calls_after_screen=0/1152
+SNOVA_I_B pk=656 signature=388 expanded_pk=153824 first_block_GF16=24 total_GF16=96
+KAT: official 100 valid and 200 changed inputs matched all three paths
+expand_us=40.8688 frames=128 rounds=9 message=96
+random_invalid api_us=127.9108 expanded_us=86.9466 screened_then_full_us=82.1911 original_calls_after_screen=0/1152
+valid api_us=128.0725 expanded_us=87.0828 screened_then_full_us=169.3149 original_calls_after_screen=1152/1152
+changed api_us=128.0179 expanded_us=86.9348 screened_then_full_us=82.1538 original_calls_after_screen=0/1152
+SNOVA_I_S pk=1016 signature=272 expanded_pk=163904 first_block_GF16=16 total_GF16=80
+KAT: official 100 valid and 200 changed inputs matched all three paths
+expand_us=44.6501 frames=128 rounds=9 message=96
+random_invalid api_us=89.2658 expanded_us=45.1238 screened_then_full_us=43.8629 original_calls_after_screen=0/1152
+valid api_us=89.2917 expanded_us=45.2021 screened_then_full_us=88.6035 original_calls_after_screen=1152/1152
+changed api_us=89.6339 expanded_us=45.3081 screened_then_full_us=43.8702 original_calls_after_screen=0/1152

@@ -1,0 +1,7 @@
+schedule,cycle,pps,median_window_p99_us,max_window_p99_us,full_calls,refreshed,fallback_groups,not_renewed_at_end
+synchronous,0,66665,804.0,1776.0,62716,8139,61400,47
+synchronous,1,70776,716.5,3186.0,62612,8139,61400,47
+synchronous,2,65396,836.5,2425.0,62740,8139,61400,47
+staggered,0,95969,749.5,5451.0,9416,7541,7843,645
+staggered,1,100662,610.5,1884.0,9341,7541,7843,645
+staggered,2,105356,569.0,629.0,9294,7541,7843,645

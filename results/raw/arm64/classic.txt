@@ -1,0 +1,30 @@
+KAT: 100 reference signatures, 200 negative checks, 2400 scalar-vs-NEON projected values OK
+Mixed 8192 frames, 16 valid, projected/direct candidates 16/16. All positions OK
+Library OpenSSL 3.5.10 1 Dec 2026, message 96, signature 135, key 321300, row 8109 B
+build_direct_1_us 2.5234
+build_direct_8_us 21.3125
+build_random_1_us 13.9375
+build_random_2_us 27.5781
+build_random_8_us 111.0000
+invalid_full_us 12.6740 full_calls 8192/8192
+invalid_direct8_us 0.4301 full_calls 0/8192
+invalid_random1_us 0.4888 full_calls 30/8192
+invalid_random2_us 0.4410 full_calls 0/8192
+invalid_random8_us 0.4377 full_calls 0/8192
+valid_full_us 12.6477 full_calls 8192/8192
+valid_random8_us 14.3099 full_calls 8192/8192
+gate_registration_us_per_key 5.2300
+100 expanded public keys, all invalid, rebuilding on demand for each group
+packets/key full_us/pkt direct_us/pkt random_us/pkt hybrid_us/pkt random_rows/key hybrid_random_rows/key random_calls hybrid_calls
+1 12.9000 5.1300 14.8000 0.4500 1.0067 0.0000 0 0
+2 12.7050 2.6800 7.5550 0.5150 1.0044 0.0100 0 0
+4 12.6925 1.7775 4.0325 0.5850 1.0133 0.0411 0 0
+8 12.7263 1.0212 2.2812 0.5613 1.0389 0.0700 0 0
+16 12.6500 0.7725 1.3856 0.5031 1.0700 0.0700 0 0
+32 12.6103 0.6097 0.9331 0.5094 1.1300 0.1500 0 0
+64 12.6053 0.5252 0.7059 0.5025 1.2367 0.2822 0 0
+100 public keys, exactly one valid packet
+packets/key full_us/batch hybrid_us/batch hybrid_rows/batch hybrid_calls/batch
+1 1279.0000 173.0000 8.0000 1.0000
+8 10065.0000 571.0000 14.0000 1.0000
+64 80315.0000 3317.0000 35.3333 1.0000

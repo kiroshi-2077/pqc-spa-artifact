@@ -1,0 +1,6 @@
+matrix layout: 383680 individual writes checked
+MAYO_1 R3  pk=1456 sig=464 epk_alloc=156704 filter_bytes=395120
+KAT 100 valid, 100 message changes, 400 projected output comparisons passed
+matrix layout: 91805 individual writes checked
+MAYO_2 R3  pk=2928 sig=239 epk_alloc=119776 filter_bytes=96288
+KAT 100 valid, 100 message changes, 400 projected output comparisons passed

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.csv -text
+*.check -text
+*.txt -text
+sha256sums -text
+
+*.csv whitespace=cr-at-eol

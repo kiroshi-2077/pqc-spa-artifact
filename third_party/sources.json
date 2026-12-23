@@ -1,0 +1,33 @@
+{
+  "uov": {
+    "file": "UOV-R3.zip",
+    "url": "https://csrc.nist.gov/csrc/media/Projects/pqc-dig-sig/documents/UOV-R3.zip",
+    "sha256": "13a1c0e9b3c17022c79e611f27e1210471d7ee0a65b4df6cccb872e8b115c7b9",
+    "version": "NIST Round 3",
+    "upstream": "https://github.com/pqov/pqov",
+    "matching_commit": "fac2ec1fe6d8ea508eab4b98eb5341e1eed930a4"
+  },
+  "mayo": {
+    "file": "MAYO.zip",
+    "url": "https://csrc.nist.gov/csrc/media/Projects/pqc-dig-sig/documents/MAYO.zip",
+    "sha256": "aeadab9e7a9262bf43a1b763f49043cae842bb3179fd0d7c4f067b72eeb16eeb",
+    "version": "NIST Round 3",
+    "upstream": "https://github.com/PQCMayo/MAYO-C",
+    "matching_commit": "805d5705581810f0529f6ae0c398e3d83c3fec29"
+  },
+  "snova": {
+    "file": "SNOVA_Round3.zip",
+    "url": "https://csrc.nist.gov/csrc/media/Projects/pqc-dig-sig/documents/SNOVA_Round3.zip",
+    "sha256": "93f36a50f816a7222290e4b5f66b4086fe5c16e84d2d0e2bef4afd0cfaf18b15",
+    "version": "NIST Round 3",
+    "upstream": "https://github.com/PQCLAB-SNOVA/SNOVA",
+    "matching_commit": "d88ef38bfa28587372f29f10482aa208c703f1aa"
+  },
+  "controls": {
+    "file": "Falcon-impl-20211101.zip",
+    "url": "https://falcon-sign.info/Falcon-impl-20211101.zip",
+    "sha256": "d9f982bd825b9903b57b686d6d26018dac173a1dff09f224cc39302f9d85a595",
+    "version": "Falcon reference 20211101",
+    "matching_commit": null
+  }
+}
