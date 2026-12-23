@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "Please cite this software when using the experiments or the archived measurements."
 type: software
 title: "PQC SPA Artifact: Early Rejection for Post-Quantum Signatures in Single-Packet Authorization Gateways"
+version: "1.0.0"
+date-released: "2026-12-23"
 authors:
   - name: "kiroshi-2077"
 repository-code: "https://github.com/kiroshi-2077/pqc-spa-artifact"
